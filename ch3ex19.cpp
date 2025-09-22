@@ -1,6 +1,6 @@
 /*
 File name: ch3ex19.cpp
-Github URL: 
+Github URL: https://github.com/clk2039/ch3ex19.git
 Programmer: Kit Miller
 Date: September 2025
 Requirements: Write a program that asks for the user's loan amount, interest rate, and the number of payments.
